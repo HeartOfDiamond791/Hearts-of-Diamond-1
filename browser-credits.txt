@@ -1,0 +1,7 @@
+Hearts of Diamond • Browser edition
+
+The world map uses public-domain Natural Earth data. The 4,396 provinces, historical boundaries, supply links and early flags include modeled approximations. The standalone game contains additional credits.
+
+Website heading typeface • Cinzel, SIL Open Font License. See Cinzel-license.txt.
+
+Flags and unit symbols are original simplified drawings. Layout references include the World Flag Chart at https://flaglog.com/1861, https://flaglog.com/1914, https://flaglog.com/1936 and https://flaglog.com/1962. Modeled standards are identified in flag labels. Germany uses neutral colors in 1936.

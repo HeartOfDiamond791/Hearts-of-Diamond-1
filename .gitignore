@@ -1,0 +1,2 @@
+# Keep local Google Search Console verification files out of new commits.
+/google*.html

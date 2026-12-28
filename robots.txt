@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://heartofdiamond791.github.io/Hearts-of-Diamond-1/sitemap.xml
