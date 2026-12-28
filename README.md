@@ -10,4 +10,4 @@ Control 75% of the world at the end of any day. That means 3,297 of 4,396 provin
 
 ## Editions
 
-GitHub Pages serves the compiled game. Choose Online and enter a trusted host’s server address to open multiplayer in a separate tab. Select your era and country there, open Online, and enter the room code or create a room. Your host must keep the server running.
+Open Online to create a room or join with a 10-character code. The host runs the multiplayer server. Players on another PC should set the same reachable address under Server or use the host’s invite link. Room codes are specific to each server.
